@@ -1,0 +1,12 @@
+# Artefatos gerados por projeto (mantém só os templates em branco)
+_projeto/copy-*.md
+_projeto/criativos.md
+_projeto/metricas.md
+_projeto/persona.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
