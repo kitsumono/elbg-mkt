@@ -98,6 +98,38 @@ tem de bom pra me fazer querer pagar?". O preguiçoso desiste na objeção; o
 de topo insiste em descobrir mais sobre a pessoa pra dizer a palavra certa
 — **ou melhora o produto**. Objeção é predisposição, não parede.
 
+### 3.1 Antecipar a objeção — o "combinado" do início
+
+O ser humano é **inseguro por natureza** e tem **medo de decidir**. No fim de
+uma apresentação de venda, mesmo quem gostou tende a **"dar uma voltinha no
+shopping"**: "vou pensar", "vou falar com minha esposa", "me chama depois" —
+é fuga da decisão, não desinteresse. Sem técnica, **9 de cada 10** que tinham
+potencial de fechar escapam por aí.
+
+A jogada é **antecipar a objeção no minuto 1**, quando a pessoa está curiosa,
+desarmada e **não pressionada** (no minuto 40 ela já está no conflito "faço ou
+não faço"). Faça um **combinado** logo no começo:
+
+> "No fim eu vou te apresentar tudo. Só te peço um favor: **se você não gostar,
+> me diz um 'não' de verdade** — prefiro seu não sincero a um 'talvez' pra não
+> me chatear. E **se você gostar e couber no seu orçamento**, a gente já faz
+> aqui no fim. Podemos combinar isso?"
+
+Por que funciona: junta **três forças** — (1) **anula a voltinha** por
+antecipação (ficou combinado que não tem "vou pensar"); (2) dá **saída
+honesta** (não gostou / sem grana → sai fora, sem pressão); (3) ativa
+**reciprocidade** — depois de um bom atendimento e conexão, a pessoa não quer
+te chatear. Combinado + encantamento + reciprocidade fecha a maioria dos que
+tinham potencial.
+
+Pré-requisitos: **conexão/rapport** primeiro (o combinado só cola com conexão —
+lembre que tem um humano do outro lado, §4) e a lembrança de que o cliente
+raramente decide no primeiro contato (é impactado várias vezes antes de virar
+lead — o comercial **fecha o que o marketing aqueceu**; liderar à decisão é
+função do vendedor). **Fronteira:** isto é **antecipar** objeção e dar saída
+real — não é prender nem pressionar. Sem solução verdadeira e sem saída
+honesta, vira manipulação (e queima — ver §1).
+
 ---
 
 ## 4. Gatilhos que funcionam (e a linha da falácia)

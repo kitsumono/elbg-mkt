@@ -165,6 +165,37 @@ não vai falhar.
 - [ ] O preço chega como alívio, não como susto?
 - [ ] A âncora é concreta (números, comparações reais), não vaga?
 
+#### 3.3.1 Psicologia de apresentação do preço
+
+Depois de construir o valor, **como o número aparece** muda a percepção. São
+táticas de **apresentação, não de mentir** — a âncora tem que ser real (preço
+"de" que nunca existiu é falsa escassez, ver `gatilhos-mentais.md`).
+
+- **Dígito da esquerda (charm pricing).** O cérebro lê o primeiro dígito e
+  arredonda pra baixo: R$1.199 é lido como "mil", não "quase dois mil". Por
+  isso terminações **9/7** (R$197) soam mais baratas que o redondo. **Falácia:**
+  1 centavo não é economia real — é percepção; usar com integridade.
+- **7 vs 9 vs redondo.** O "9" banalizou (a mente já associa a "quase o número
+  cheio"); o **7** (R$197) soa como "cálculo/margem enxuta" e distancia mais do
+  redondo. Já o **número redondo passa premium/qualidade** — high ticket e luxo
+  **não quebram** o preço (R$5.000, "150 mil"). Barato → quebrado; caro → redondo.
+- **Percentual vs valor absoluto** (para desconto). Regra dos R$100: produto
+  **≤ ~R$100** → mostrar o desconto em **%** (20% parece mais que R$6). Produto
+  **> R$100** → mostrar em **valor absoluto** (R$200 parece mais que 20%). Use
+  o formato cujo **número é maior**.
+- **Três opções + âncora (decoy).** Não apresente a oferta principal sozinha —
+  ponha-a **entre outras** (no máximo 3 numa escala). Uma opção mais cara
+  ancora e faz a do meio (a que você quer vender) parecer justa. Apresente
+  **do maior pro menor** (âncora alta primeiro) e **destaque** a recomendada
+  ("mais vendido", cor/tamanho). É o refino visual dos "dois planos" de 3.6.
+- **Fracionamento.** Preço alto dói menos fracionado: "**6× de R$50**" no lugar
+  de "R$300"; "**R$333/dia**" no lugar de "R$10 mil/mês". Destacar a parcela.
+  Contextual: luxo/high ticket às vezes mostra **à vista** de propósito (o
+  cheio comunica valor).
+- **Frete grátis (físico).** Embutir o frete no preço e comunicar "**frete
+  grátis**" converte mais que "preço + frete" (aversão a taxa adicional) —
+  desde que o preço cheio não te tire da faixa competitiva.
+
 ### 3.4 Empilhamento (stack de soluções e bônus)
 
 A entrega principal resolve o problema central. O empilhamento é o que

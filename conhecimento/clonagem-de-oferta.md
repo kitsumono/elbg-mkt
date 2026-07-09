@@ -62,6 +62,51 @@ nem sempre. Já teve oferta com biblioteca cheia rodando no vermelho, e
 oferta enxuta lucrando muito. Anúncio ativo diz que ela *insiste* — não
 prova que ela *lucra*. Cruze com os outros sinais.
 
+**Critérios de entrada (números de referência).** Servem de gatilho pra
+**separar** uma oferta e passar a acompanhá-la — não são veredito:
+- **Nº de anúncios ativos:** ~**30** é o mínimo que chama atenção; **50** já é
+  interessante; **100+** é escala clara. Abaixo de 30 só entra se o criativo
+  for muito diferente/superproduzido (sinal de aposta séria).
+- **Volume de tráfego** (ferramenta tipo similarweb, com ressalva de imprecisão
+  e atraso): **10k** visitas/mês é o piso; **50k** já não parece só teste;
+  **100k+** é potencial forte de escala.
+
+**Acompanhe antes de escolher (a curva, não a foto).** O erro comum é subir no
+impulso ao ver uma biblioteca cheia. A disciplina: separar **5–10 ofertas por
+semana** e acompanhar a **curva de anúncios ativos por 3–5 dias**. Você quer
+**constância/crescimento**, não uma foto num pico. Uma oferta com 10 anúncios
+hoje que vira 168 em três dias vale mais que uma estática com 400. No fim da
+janela, escolher a **campeã** (a que escala com mais consistência) e só aí ir
+pro teste. Mais análise antes de gastar = mais assertividade.
+
+**Sinais públicos extras (cruzar com o nº de anúncios):**
+- **Múltiplas contas na mesma oferta** — pesquisar **fragmentos** (trecho do
+  texto/título/descrição) e o **domínio** na biblioteca revela quantas contas
+  rodam a mesma oferta. Muitas contas = lateralização = escala madura.
+- **Múltiplas fontes de tráfego** — achou no Meta e também aparece no Google
+  (rede de pesquisa) e no YouTube? Oferta bem posicionada, escala avançada.
+- **sitemap.xml do domínio** — abrir `dominio/sitemap.xml` lista as URLs do
+  domínio: dá pra descobrir **upsell, back-redirect, pré-cells e ofertas novas
+  em teste**. É inteligência pública valiosa (inclusive pra achar a próxima
+  oferta do player antes de escalar).
+- **Reclame Aqui** — pesquisar o nome da oferta: **volume e recência de
+  reclamação** é termômetro de **volume de venda** (muita reclamação nas
+  últimas 24h ≈ muita venda/dia). Sinal indireto de que a oferta gira.
+
+**Triagem rápida do tipo de funil (pelo anúncio).** Antes de investir tempo,
+identifique pra onde o anúncio leva — muda se vale modelar pro seu jogo:
+página de vendas · quiz · VSL · **X1/WhatsApp** (venda no atendimento) ·
+drop/físico · nutra. Ex.: se o seu jogo é página/VSL, uma oferta que roda
+**só X1** não serve de molde direto. Ofertas que rodam **direto pro checkout**
+às vezes são a brecha (você melhora pondo uma página/VSL na frente — ver §3,
+Erro 4).
+
+**Gerar termos de mineração com IA.** Pedir a um modelo (ex.: Gemini) uma lista
+de palavras-chave/faixas de ticket pra buscar na biblioteca do nicho (ex.:
+"por apenas R$19,90", termos de domínio de checkout/quiz) acelera a garimpagem
+e diversifica os termos — quanto mais nichado o termo, melhor a oferta que
+aparece.
+
 ### Os 3 níveis de inteligência (mineração)
 
 1. **Casual (topo de funil).** Bater o olho numa biblioteca cheia e clonar
@@ -163,7 +208,11 @@ num leilão ruim (CPM e CPC caros) — pior do que não ter rodado.
 **Certo:** não reaproveitar o arquivo cru. **Modelar e recriar** o
 conceito do criativo com material próprio (ver módulo de criativos —
 "modelar o que já funciona"). Criativo recriado é criativo novo aos olhos
-da plataforma e ainda dá margem pra melhorar sobre o original.
+da plataforma e ainda dá margem pra melhorar sobre o original. Uma tática
+prática: subir o conceito com **micro-variações de gancho** (5+ aberturas
+diferentes sobre o mesmo body) — além de gerar volume de teste, faz o seu
+criativo **parecer novo** e não concorrer de frente com o original no
+mesmo leilão (o original tem pixel mais velho e mais orçamento — ver Erro 2).
 
 ### Erro 2 — Clonar pelo mesmo preço
 

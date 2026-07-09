@@ -240,10 +240,11 @@ transfere (oferta, criativo nativo, teste por volume), mas a mecânica e as
 regras de cada canal mudam — teste pra achar o seu.**
 
 - **TikTok Ads:** criativo **nativo/UGC** manda (o que parece anúncio morre).
-  Tem **regras próprias de aprovação/bloqueio** — reprovação de criativo/URL
-  e bloqueio de conta são comuns (o análogo do `algoritmo-meta.md`, mas do
-  TikTok): capriche em conformidade de criativo/URL e saúde de conta. Bom pra
-  público mais jovem e criativo de vídeo.
+  Otimiza **muito rápido** (janela curta), CPM/CPC baratos, e os mesmos
+  criativos validados na Meta/Reels/Shorts costumam funcionar. Tem estruturas
+  próprias (Smart / CBO manual / ABO), aquecimento de conta e **regras de
+  aprovação/bloqueio** próprias. **Cobertura completa: `trafego-tiktok.md`**
+  (validação, escala, CVR/avatar/precel e a fronteira de contingência).
 - **Google Ads:** jogo diferente — **intenção** (search/PMax) e YouTube.
   Captura quem já procura a solução (fundo de funil), complementa o frio da
   Meta.
