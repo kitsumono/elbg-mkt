@@ -185,6 +185,27 @@ cada, tira a média. Ex.: R$4, R$3, R$7 → **IC ideal ≈ R$5**.
 `esteira-de-monetizacao.md`) ou a **conversão de checkout**. Ticket médio
 maior = mais poder de leilão = escala. É a alavanca preferida.
 
+## 4.4 Sinais de valor percebido (aprendizados de operação)
+
+Coisas que **não** aparecem como uma métrica isolada, mas vazam conversão no
+estágio **página/oferta** — colhidas rodando o sistema. Se a assinatura aponta a
+**página** (B) e a oferta está correta, checar estes três antes de mexer no resto:
+
+- **Bônus sem vantagem exposta** → oferta fraca. Bônus listado cru não gera
+  sensação de ganho. Corrigir com **value stack visual**: cada bônus com **valor
+  ancorado + riscado + "grátis hoje"**, **total riscado → preço**. (Ver
+  `funis-de-venda.md` §7.)
+- **Nome pelo formato ("PDF", "apostila")** → **commoditiza e derruba o valor
+  percebido** (afeta CTR do criativo **e** conversão da página). Nomear pelo
+  **veículo/transformação** (Guia/Método) — na capa, na copy e no criativo. (Ver
+  `entregavel.md` §1.)
+- **Capa crua / IA fraca** → topo de funil fraco: a capa aparece no criativo e
+  na página. Gerar em **modelo bom**, prompt atmosférico neutro reutilizável.
+  (Ver `entregavel.md` §4 e `geracao-de-imagem.md`.)
+
+Esses três não se leem num número só — são a camada de **valor percebido** por
+trás da assinatura da página.
+
 ## 5. O que a skill de análise recebe e devolve
 
 **Entrada esperada** (o usuário cola/anexa): print ou export do gerenciador

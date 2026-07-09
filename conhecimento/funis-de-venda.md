@@ -160,13 +160,19 @@ importante de ticket: no **low ticket** a comunicação é **objetiva e direta**
 longa e mais rodeio pra construir valor. Low ticket = objetividade + visual
 que tangibiliza (ver `entregavel.md`).
 
+> **Mobile-first.** A maioria do tráfego é **mobile** — a página nasce
+> **responsiva**: uma coluna, botão grande, imagem leve, dobra que cabe na tela,
+> texto legível sem zoom. Testar no celular **antes** de subir.
+
 Template reutilizável pra funis de página/VSL (gerável por IA):
 
 1. **Topo** — título + subtítulo + foto + botão que leva à oferta.
 2. **O que você vai receber.**
 3. **Por que escolher nosso material** — benefícios.
-4. **3 bônus** conectados à oferta.
-5. **Oferta** (preço, condições).
+4. **3 bônus** conectados à oferta — com **value stack visual**: cada bônus com
+   **valor ancorado + riscado + "grátis hoje"**, **total riscado → preço**
+   (bônus listado cru não gera vantagem; a vantagem tem que ficar **exposta**).
+5. **Oferta** (preço, condições) — âncora e total riscado **antes** do preço final.
 6. **Exemplo do material** que o cliente recebe.
 7. **Depoimentos** (prova social).
 8. **Garantia de 7 dias** (inversão de risco — ver `construcao`, 3.5).

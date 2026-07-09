@@ -12,3 +12,18 @@
 | 3 | | | | | | | |
 
 **Vencedor:** ___  → variações de hook (5 visual + 5 copy) mantendo body/ângulo.
+
+---
+
+**Spec de imagem por conceito** — é o "spec do criativo" que a `/criar-criativos`
+entrega quando o **conector de imagem está desligado**; com Higgsfield ligado,
+vira a própria geração (ver `geracao-de-imagem.md`).
+
+| # | Prompt final (sem texto na imagem) | Modelo | Proporção | Notas de estilo (paleta/clima) |
+|---|---|---|---|---|
+| 1 | | | 1:1 / 4:5 / 9:16 | |
+| 2 | | | | |
+
+> Ângulo vem da **curadoria por dado** (ângulo vencedor da `/analisar-metricas`)
+> quando existir — não força bruta. Estilo, paleta, proporção e modelo herdam do
+> `CLAUDE.md` / `_projeto/identidade-visual.md`. Portão: **só gerar após aprovação**.

@@ -48,7 +48,9 @@ Base já definida no sistema (ver `clonagem-de-oferta.md` §2 e
   reclamação.
 - **Reposicionamento:** o PDF é o **veículo**, não a oferta. "20 mapas
   mentais" é veículo; "Kit Revisão Rápida para Medicina" é a oferta. Venda a
-  transformação (ver `construcao-de-oferta.md`, 3.1).
+  transformação (ver `construcao-de-oferta.md`, 3.1). **Nomear pelo formato
+  ("PDF", "apostila") commoditiza e derruba o valor percebido** — nome pelo
+  veículo/transformação (Guia/Método). Vale na capa, na copy **e** no criativo.
 
 Este módulo cuida do próximo nível: **como esse material é diagramado** pra
 virar vantagem.
@@ -89,8 +91,12 @@ Imagens, encaixados. Se os quatro estão lá, bem espaçados, a página está
 
 ## 3. Especificações práticas
 
-- **Ferramenta:** Canva (resolve ~100% dos casos). Ícones e imagens da
-  própria biblioteca do Canva, ou gerados por IA.
+- **Ferramenta:** duas rotas. **Canva** (resolve ~100% dos casos; ícones/
+  imagens da biblioteca ou gerados por IA) **ou HTML→PDF pelo navegador** —
+  diagramar em HTML (ícones **SVG** + fotos geradas por IA) e imprimir/exportar
+  pra PDF pelo próprio navegador. É a alternativa **sem plano pago**, com
+  controle total de layout e fácil de versionar/gerar em série. Escolha pelo
+  caso; as duas entregam o layout executor.
 - **Formato:** folha **A4** (em pé ou deitado, conforme o produto). Por quê
   A4: lê bem **e** dá pra imprimir e fazer **criativo demonstrativo** sem
   rediagramar.
@@ -114,6 +120,11 @@ Depois de diagramado, o entregável realimenta o topo do funil:
 - **No criativo:** fazer **criativo demonstrativo** mostrando o layout
   folheando o material (ver `criativos.md`). Como o material é A4, imprime e
   filma sem retrabalho. O design vira o próprio anúncio.
+- **A capa é o rosto do produto (topo de funil).** Ela aparece na página **e**
+  no criativo — então **nunca crua**: gerar em **modelo bom**, com prompt
+  **atmosférico neutro** (clima da transformação, sem texto), **reutilizável** na
+  página e no anúncio. Com o conector de imagem (Higgsfield) ligado, gera direto;
+  sem ele, sai o **spec da capa** (ver `geracao-de-imagem.md`).
 
 Ou seja: o esforço de diagramação paga duas vezes — no valor percebido do
 produto **e** como material de criativo.
@@ -142,6 +153,11 @@ invenção.
 **Imagens/ilustrações:**
 > "Gere [N] imagens/ilustrações no estilo [descrever], paleta [hex], pra
 > ilustrar a página '[título]' do entregável. Formato pra encaixe em A4."
+
+**Capa do entregável (topo de funil):**
+> "Gere a capa do [Guia/Método] '[nome/transformação]', estilo [identidade
+> visual], paleta [hex], clima **atmosférico neutro**, **sem texto sobreposto**,
+> proporção A4 retrato — reutilizável como imagem de página e de criativo."
 
 **Checklist de página (a IA revisa a diagramação):**
 > "Esta página do entregável tem os 4 elementos (título em destaque 24+,

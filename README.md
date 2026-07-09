@@ -21,7 +21,8 @@ do começo ao fim.
 
 ```
 LEIA-ME.md         → índice + guia por necessidade (comece aqui)
-conhecimento/      → a teoria (22 módulos), o "como pensar"
+CLAUDE.md          → identidade visual + regras sempre-on (carrega toda sessão)
+conhecimento/      → a teoria (24 módulos), o "como pensar"
 templates/         → esqueletos de partida (andaime, não gabarito)
 .claude/skills/    → as ações (8 skills) — entregam artefato pronto
 _projeto/          → a camada viva, preenchida por projeto
@@ -35,8 +36,9 @@ _projeto/          → a camada viva, preenchida por projeto
 ## Princípios
 
 Direto e sem hype — **tira a falácia**. Carregamento enxuto pra rodar barato
-(índice → 1–3 módulos → checkpoint → clear). Pronto pra conector (MCP/checkout)
-quando você ligar. Fronteiras respeitadas (nada de fraude/cloaking/dado roubado
+(índice → 1–3 módulos → checkpoint → clear). Pronto pra conector de dados
+(MCP/checkout) **e de imagem** (Higgsfield, opcional e desacoplado) quando você
+ligar. Fronteiras respeitadas (nada de fraude/cloaking/dado roubado
 como manual).
 
 ## Origem

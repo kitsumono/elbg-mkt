@@ -37,8 +37,11 @@ decisão.
 - **Conectores (MCP) — opcional, você conecta.** Se você ligar um MCP (Meta
   Marketing API, plataforma de checkout), as skills que leem dados
   (`visualizar-metricas`, `analisar-metricas`) usam ele automaticamente pra
-  puxar métricas ao vivo. Sem conector, elas rodam no modo export/colar — nada
-  trava. Conectar é um passo seu, fora do markdown.
+  puxar métricas ao vivo. E, pra **imagem**, se você ligar o MCP do **Higgsfield**
+  (`https://mcp.higgsfield.ai/mcp`), a `criar-criativos` e a `montar-entregavel`
+  **geram** as imagens; sem ele, entregam o **spec** pronto pra gerar onde quiser
+  (ver `geracao-de-imagem.md`). Sem conector, tudo roda no modo export/colar/spec
+  — nada trava. Conectar é um passo seu, fora do markdown.
 
 As skills leem as camadas: a teoria pra saber pensar, o `_projeto/` pra saber
 sobre o quê, os `templates/` pra formatar. É isso que faz o sistema **se
@@ -100,13 +103,15 @@ Ache sua situação. Vá pro que ela aponta.
 | Vou clonar/modelar uma oferta que já roda | `clonagem-de-oferta.md` |
 | Quero sair do zero até rodar, rápido e barato | `playbook-validacao-24h.md` |
 | Preciso escolher o funil / montar a página | `funis-de-venda.md` |
-| Vou fazer os criativos | **`/criar-criativos`** |
+| Vou fazer os criativos (por último — depois de site + entregável) | **`/criar-criativos`** |
+| Gerar as imagens (criativo/capa) ou pegar o spec | `geracao-de-imagem.md` (Higgsfield opcional) |
 | Vou montar o entregável do cliente (PDF/SaaS/curso…) | **`/montar-entregavel`** |
 | Minha conta não gasta / não aprova / não escala | `algoritmo-meta.md` |
 | Configurar rastreamento (pixel / CAPI / atribuição) | `tracking-e-pixel.md` |
 | Ver/monitorar métricas num painel só | **`/visualizar-metricas`** |
 | Recuperar venda (checkout/pix/boleto) ou chargeback | `recuperacao-e-crm.md` |
-| Vou subir / escalar campanha | `trafego-e-campanhas.md` |
+| Vou subir / escalar campanha (Meta) | `trafego-e-campanhas.md` |
+| Vou rodar / escalar no TikTok Ads | `trafego-tiktok.md` |
 | Vendi — e agora? Quero mais lucro por cliente | `esteira-de-monetizacao.md` |
 | Quero surfar tendência/sazonalidade (timing) | `tendencias-e-sazonalidade.md` |
 | Rodou e não escalou — o que os números dizem? | `/analisar-metricas` → `diagnostico-de-metricas.md` |
@@ -127,9 +132,10 @@ Ache sua situação. Vá pro que ela aponta.
 1. /montar-oferta        → entrevista molda o projeto (_projeto/briefing)
 2. Pesquisa + Oferta     → construcao-de-oferta + persuasao-e-copy
    (ou Clonagem)         → clonagem-de-oferta (modelar o que já roda)
-3. Entregável            → /montar-entregavel (formato pelo contexto)
-4. Funil + Página        → funis-de-venda
-5. Criativos             → criativos
+3. Copy + Página (site)  → /criar-copy (a copy modela tudo; página mobile-first)
+4. Entregável (+ capa)   → /montar-entregavel (formato pelo contexto)
+5. Criativos             → /criar-criativos (POR ÚLTIMO: usa a página final, a
+                           capa e o ângulo vencedor das métricas)
 6. Conta saudável        → algoritmo-meta (antes de gastar)
 7. Subir campanha        → trafego-e-campanhas
 8. Validar (24h)         → playbook-validacao-24h
@@ -171,11 +177,19 @@ amarra os passos 2–8 na prática, pra sair do zero até o primeiro dado.
 - **`entregavel.md`** — execução do entregável: o "layout executor" (4
   elementos), specs de diagramação, geração por IA e tangibilização. Como
   gerar o melhor entregável possível ao clonar/criar uma oferta.
+- **`geracao-de-imagem.md`** — o conector de imagem **plugável**: com o MCP
+  (Higgsfield) ligado, gera; sem ele, entrega o **spec do criativo**. Cérebro no
+  sistema, gerador intercambiável. Serve `criar-criativos` e a capa do entregável.
 - **`algoritmo-meta.md`** — como a IA da Meta decide quem escala: camadas,
   trust tier, entity ID, saúde/aquecimento de conta. Inclui a fronteira das
   técnicas cinzas (o que são, o risco — sem manual de fraude).
 - **`trafego-e-campanhas.md`** — BIDCAP, CBO, escala baiana, estrutura de
-  conjuntos, fluxo teste → escala (subir 30%/dia, nunca dobrar).
+  conjuntos, fluxo teste → escala (subir 30%/dia, nunca dobrar). É o núcleo
+  Meta.
+- **`trafego-tiktok.md`** — a fonte TikTok (pouco explorada, otimiza rápido):
+  Smart / CBO / ABO, aquecimento de conta, validação (valide antes em outra
+  fonte), escala, CVR/avatar/precel — e a fronteira de contingência (farm/
+  cloaker = conceito e risco, não manual).
 - **`esteira-de-monetizacao.md`** — o lucro do MESMO cliente: upsell (3
   formatos + teste), downsell, cross-sell, order bump, escada de ascensão.
 - **`diagnostico-de-metricas.md`** — cérebro da análise (skill
@@ -239,11 +253,12 @@ amarra os passos 2–8 na prática, pra sair do zero até o primeiro dado.
 
 ---
 
-*Estado: ELBG-Mkt v1 — 22 módulos + 8 skills (`elbg` orquestrador,
+*Estado: ELBG-Mkt v1 — 24 módulos + 8 skills (`elbg` orquestrador,
 `montar-oferta`, `criar-copy`, `criar-criativos`, `montar-entregavel`,
-`analisar-metricas`, `visualizar-metricas`, `contexto`) + `templates/`. Um
-comando conduz tudo (`/elbg`), skills entregam artefato pronto, carregamento
-enxuto pra rodar barato, e pronto pra conector (MCP/checkout) quando você
-ligar. Cobre a jornada inteira em todos os modelos (low ticket, high ticket,
+`analisar-metricas`, `visualizar-metricas`, `contexto`) + `templates/` +
+`CLAUDE.md` (identidade visual e regras sempre-on). Um comando conduz tudo
+(`/elbg`, na ordem copy → site → entregável → criativos), skills entregam
+artefato pronto, carregamento enxuto pra rodar barato, e pronto pra conector de
+dados (Meta/checkout) **e de imagem** (Higgsfield) quando você ligar. Cobre a jornada inteira em todos os modelos (low ticket, high ticket,
 SaaS, e-commerce, serviço). Sistema vivo: novo conteúdo entra como módulo novo
 ou aprofunda um existente — tira a falácia, mantém a fronteira, cruza os pares.*

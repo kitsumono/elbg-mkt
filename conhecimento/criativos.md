@@ -85,6 +85,13 @@ Isso conecta direto com o pilar Persona de `construcao-de-oferta.md` (4.1)
 e com o processo de pesquisa (seção 5 de lá). O criativo é o ponto onde
 essa pesquisa vira imagem e hook.
 
+### 3.1 O dado também aponta o ângulo
+
+Quando já rodou e existe análise (`/analisar-metricas`), o **ângulo/formato/hook
+vencedor** vira o ponto de partida do próximo criativo — **curadoria por dado,
+não força bruta**. Sem dado, vale a pesquisa de objeção acima. Com dado, prioriza
+o que já performou e testa variação em cima (3–4 relevantes > 10 aleatórios).
+
 ---
 
 ## 4. Convenções de anúncio (o que costuma funcionar)
@@ -110,6 +117,13 @@ A IA gera os criativos, mas obedece ao contexto (ver
 `construcao-de-oferta.md`, seção 8). Se a IA já foi "educada" recriando a
 página de vendas, ela entende a oferta e gera prompts/criativos melhores.
 Estes scaffolds servem às skills de criativo do ELBG-Mkt.
+
+> **Identidade visual + conector.** O prompt herda a identidade visual do
+> projeto (`CLAUDE.md` / `_projeto/identidade-visual.md`: estilo, paleta,
+> proporção, modelo). E a **geração é plugável**: com o MCP de imagem
+> (Higgsfield) ligado, a skill **gera**; sem ele, entrega o **spec** pronto — ver
+> `geracao-de-imagem.md`. O sistema é o cérebro; o gerador é executor. Portão
+> fixo: **apresentar os prompts/specs e só gerar após aprovação.**
 
 **Gerar conceitos de criativo (não só imagem):**
 > "Contexto da oferta: [colar página/briefing]. Persona e objeções:
@@ -165,8 +179,14 @@ Linha de produção enxuta pra gerar muitos criativos:
 
 **Nomeação (entregável é veículo).** O produto entregue é só o veículo —
 o criativo vende a **transformação**, não o artefato. "20 mapas mentais" é
-veículo; "Kit Revisão Rápida" é oferta. (Ver `construcao-de-oferta.md`,
-3.1/3.2.)
+veículo; "Kit Revisão Rápida" é oferta. Nomear pelo **formato** ("PDF",
+"apostila") **commoditiza e derruba o valor percebido** — vale na capa, na copy
+e no criativo. (Ver `construcao-de-oferta.md`, 3.1/3.2.)
+
+**Capa não é enfeite (topo de funil).** A capa do entregável aparece no criativo
+e na página — capa crua / IA fraca **não atrai**. Gerar em **modelo bom**, com
+prompt **atmosférico neutro** reutilizável nos dois lugares (ver `entregavel.md`
+§4 e `geracao-de-imagem.md`).
 
 ## 6. Checklist de criativo
 
@@ -183,4 +203,5 @@ veículo; "Kit Revisão Rápida" é oferta. (Ver `construcao-de-oferta.md`,
 
 *Encaixa com: construcao-de-oferta.md (persona, componentes),
 trafego-e-campanhas.md (estrutura de teste), clonagem-de-oferta.md
-(referência de mercado).*
+(referência de mercado), geracao-de-imagem.md (gerar via conector ou spec),
+entregavel.md (capa/tangibilização), diagnostico-de-metricas.md (ângulo vencedor).*

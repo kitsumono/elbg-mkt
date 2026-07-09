@@ -26,14 +26,25 @@ aconselha.
    pergunta ou lacuna marcada).
 3. Escrever seguindo `vsl-e-copy.md`: as 3 vendas (conteúdo→esperança→valor),
    os 7 blocos, linguagem simples/específica, uma persona, prova em cada
-   promessa, escassez/urgência honestas. Hook por último.
+   promessa, escassez/urgência honestas. Hook por último. Ao montar a oferta na
+   página, usar **value stack visual** no bloco de bônus (cada bônus com valor
+   ancorado + riscado + "grátis hoje" → total riscado → preço) e **nomear por
+   transformação, nunca pelo formato** (Guia/Método, não PDF/apostila).
 4. **Salvar o arquivo** (ex.: `_projeto/copy-vsl.md`, `_projeto/copy-pagina.md`)
-   e apresentar. Oferecer uma rodada de revisão ("onde afrouxa em cada venda?").
-5. Emendar: "quer que eu gere os criativos (`/criar-criativos`) em cima dessa
-   copy?".
+   e apresentar. Se gerar a **página em HTML**, entregar **mobile-first e
+   responsiva** (a maioria do tráfego é mobile). Oferecer uma rodada de revisão
+   ("onde afrouxa em cada venda?").
+5. Emendar: a copy vem **antes** de site, entregável e criativos — ela modela
+   todos. Próximo passo natural: "quer que eu monte o entregável
+   (`/montar-entregavel`) agora?". Os **criativos ficam pro fim**, depois de
+   página e entregável fechados (usam a página final + a capa + o ângulo
+   vencedor das métricas).
 
 ## Regras
 - **Entrega arquivo pronto**, editável, não um resumo.
+- **Página em HTML nasce mobile-first/responsiva** (maioria do tráfego é mobile).
+- **Value stack visual nos bônus** e **nome por transformação (Guia/Método),
+  nunca "PDF"** — formato commoditiza e derruba valor percebido.
 - Não inventar prova/número — usar os reais do briefing; se não houver, marcar
   [LACUNA] pra o usuário preencher.
 - Ler só os módulos acima (economia).

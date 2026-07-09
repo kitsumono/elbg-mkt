@@ -1,38 +1,73 @@
 ---
 name: criar-criativos
 description: >
-  Gera os criativos prontos — conceitos, ângulos, hooks e prompts de imagem/
-  vídeo — a partir do briefing. Entrega a matriz preenchida + prompts, não
-  orientação. Use quando o usuário disser "cria os criativos", "gera os
-  anúncios", "me dá os hooks/prompts", ou /criar-criativos.
+  Gera os criativos prontos — conceitos, ângulos, hooks e specs/prompts de
+  imagem — a partir do briefing, da copy e do entregável, curados pelo que os
+  dados já mostraram. Se o conector de imagem (Higgsfield) estiver ligado, gera
+  a imagem; se não, entrega o spec pronto. É o último passo de produção. Use
+  quando o usuário disser "cria os criativos", "gera os anúncios", "me dá os
+  hooks/prompts", ou /criar-criativos.
 ---
 
 # /criar-criativos — Produz os criativos (arquivo pronto)
 
-Transforma o briefing (e a copy, se houver) em uma matriz de criativos pronta
-pra produzir/testar.
+Transforma o briefing **+ a copy + o entregável** em uma matriz de criativos
+pronta pra produzir/testar — **curada pelo que os dados já mostraram**, não força
+bruta. É o **último passo de produção** (depois de copy, site e entregável):
+assim o criativo usa a página final, o **ângulo vencedor das métricas** e a
+**capa real** do entregável.
 
 ## Dependências
-- `_projeto/briefing-oferta.md` (+ `_projeto/copy-*.md` se existir).
-- `conhecimento/criativos.md` (modelar o que funciona; anatomia ângulo/formato/
-  hook/body/CTA; variação de hook; prompts).
+- `_projeto/briefing-oferta.md` — persona, oferta, ângulos.
+- `_projeto/copy-*.md` — a copy/página já fechada (o criativo modela a
+  comunicação que vende).
+- `_projeto/entregavel*` — capa/mockup do entregável (ativo de topo de funil).
+- **Saída da `/analisar-metricas`** (se houver) — ângulos/formatos/hooks que já
+  performaram, pra priorizar.
+- **Identidade visual:** `CLAUDE.md` (defaults) + `_projeto/identidade-visual.md`
+  (marca do projeto).
+- `conhecimento/criativos.md` (modelar o que funciona; anatomia; prompts).
 - `conhecimento/gatilhos-mentais.md` (ângulos por gatilho).
-- `templates/matriz-criativos.md` (esqueleto).
+- `conhecimento/geracao-de-imagem.md` (conector opcional: gerar vs spec).
+- `templates/matriz-criativos.md` (esqueleto — já traz modelo/proporção/notas de estilo).
 
 ## Workflow
-1. Puxar persona/dores/ângulos do briefing (e da pesquisa de objeção, se tiver).
-2. Gerar **≥6 conceitos** (ideal 10) na matriz: ângulo, formato (curiosidade/
-   avatar/prova/depoimento/VSL), hook de copy, hook visual, body, CTA. Variar
-   ângulos; fugir do "panfletão".
-3. Para cada conceito, escrever o **prompt final de imagem/vídeo** pronto pra
-   colar num gerador.
-4. **Salvar o arquivo** (ex.: `_projeto/criativos.md`, com a matriz preenchida
-   + prompts) e apresentar.
-5. Emendar: "validou um? eu gero 5 variações de hook mantendo o body" e
-   "quer subir? veja `trafego-e-campanhas.md` + `algoritmo-meta.md`".
+1. **Ler o contexto** — marca/oferta do briefing + copy/página fechada + capa do
+   entregável (ler a pasta `conhecimento/` só no que a tarefa pedir).
+2. **Ler os dados** — se existe análise de métricas, priorizar os **ângulos/
+   formatos/hooks vencedores** (curadoria por dado). Sem dados, partir da
+   pesquisa de objeção (`criativos.md` §3).
+3. **Herdar a identidade visual** — estilo, paleta, proporções, modelo preferido
+   (`CLAUDE.md` / `_projeto/identidade-visual.md`).
+4. **Montar os prompts** combinando **marca + oferta + ângulo vencedor +
+   identidade visual** (material real, nunca genérico).
+5. **Propor 3–4 variações RELEVANTES** (curadas pelos dados, não 10 no chute).
+   Preencher a matriz: ângulo, formato, hook copy, hook visual, body, CTA — e,
+   por conceito, o **spec** (prompt final, modelo, proporção, notas de estilo).
+6. **Modo interativo (portão):** apresentar os prompts/specs pra revisão e
+   ajuste. **Só gerar após aprovação.**
+7. **Detectar o conector de imagem** (`geracao-de-imagem.md`):
+   - **Higgsfield ligado** → gerar em alta resolução e devolver os **links lado
+     a lado** com cada conceito.
+   - **Desligado** → entregar os **specs do criativo** prontos pra gerar onde
+     quiser.
+   - Geração falhou → degradar pro spec, **sem travar**.
+8. **Salvar o arquivo** (`_projeto/criativos.md`: matriz + specs + links, se
+   houver) e apresentar.
+9. Emendar: "validou um? eu gero 5 variações de hook mantendo o body" e "quer
+   subir? veja `trafego-e-campanhas.md` + `algoritmo-meta.md`".
 
 ## Regras
-- **Entrega a matriz preenchida + prompts**, não dicas genéricas.
-- Modelar o que funciona; nunca instruir a subir rip cru do concorrente
-  (recriar — ver `clonagem-de-oferta.md`, Erro 1).
+- **Entrega a matriz + specs** (e as imagens, se o conector estiver ligado) —
+  não dicas genéricas.
+- **Curadoria por dado, não força bruta** — 3–4 variações que fazem sentido >
+  10 aleatórias.
+- **Só gera após aprovação** — o portão interativo vale sempre, conector ligado
+  ou não.
+- **Desacoplado:** o sistema funciona **sem** Higgsfield — nesse caso entrega o
+  spec. Nunca depender do conector.
+- **Nomear por transformação, nunca pelo formato** (Guia/Método, não PDF) — vale
+  no criativo. **Capa nunca crua** (topo de funil).
+- Modelar o que funciona; nunca subir rip cru do concorrente (recriar —
+  `clonagem-de-oferta.md`, Erro 1).
 - Ler só os módulos acima (economia).
