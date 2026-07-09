@@ -37,6 +37,15 @@ concorrência.
 - **Base pra escalar:** ticket médio alto (esteira — ver
   `esteira-de-monetizacao.md`). Formato novo + ticket médio alto = escala com
   margem.
+- **Expansão de mecanismo (o "primo" do vencedor).** Não precisa inventar do
+  zero: pegue um **mecanismo que está escalando** e crie uma **variação dentro
+  da mesma tendência**. Ex.: "ganhar dinheiro vendo vídeos" → "ganhar dinheiro
+  ouvindo música"; "truque da banana" → "truque da maçã/melancia"; "sal rosa"
+  (que veio dos EUA) → uma versão própria. Você surfa a onda comprovada com um
+  invólucro que ainda não saturou — é dar **nome novo** a um mecanismo validado
+  (ver `construcao-de-oferta.md`, 3.2). As maiores ofertas raramente são cópia
+  crua escalada; são um **padrão de tendência trazido de forma única** (de fora
+  pro Brasil, do Brasil pra fora, ou de um mecanismo pro seu primo).
 - É a aplicação prática do **nível 5 de sofisticação**: quando o mercado
   satura, um formato/ângulo novo reseta o jogo.
 

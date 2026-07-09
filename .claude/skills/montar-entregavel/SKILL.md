@@ -26,6 +26,9 @@ contexto, decide o formato e produz** — em vez de forçar um molde.
   - SaaS/app → `conhecimento/ux-e-produto.md` + `conhecimento/saas-seguranca.md`.
   - Qualquer → `conhecimento/construcao-de-oferta.md` (3.1 transformação; 3.6
     anti-reembolso) e `conhecimento/criativos.md` (tangibilização/demo).
+  - Capa/imagens → `conhecimento/geracao-de-imagem.md` (gerar via conector ou
+    entregar o spec) + identidade visual (`CLAUDE.md` /
+    `_projeto/identidade-visual.md`).
 
 ## Passo 0 — Decidir o formato pelo contexto
 
@@ -53,8 +56,15 @@ Aplicar `entregavel.md`:
   texto curto (10–12, sem justificar, com respiros), blocos de destaque
   pastéis, ícones/imagens na paleta. A4 (imprimível → vira criativo demo).
 - **Gerar de fato:** produzir o conteúdo estruturado (via prompts da §5 do
-  `entregavel.md`) e o arquivo (PDF/HTML diagramado, ou pacote pronto pra
-  Canva). Reposicionar como transformação, não "20 PDFs".
+  `entregavel.md`) e o arquivo. Duas rotas de diagramação: **Canva** ou
+  **HTML→PDF pelo navegador** (ícones **SVG** + fotos IA, imprimir/exportar pra
+  PDF) — alternativa **sem plano pago**, com controle total de layout e fácil de
+  gerar em série. Reposicionar como **transformação** (Guia/Método), nunca "20
+  PDFs"/formato.
+- **Capa = ativo de topo de funil.** A capa aparece na página e no criativo —
+  nunca subir IA fraca. Gerar em **modelo bom**, com prompt **atmosférico
+  neutro** (reutilizável na página e no anúncio). Com o conector ligado, gera
+  direto; sem ele, sai o **spec da capa** (ver `geracao-de-imagem.md`).
 
 ### Ramo B — SaaS / app (o produto é o entregável)
 O "entregável" é o software funcionando + a experiência que retém:
@@ -93,6 +103,12 @@ página de vendas e **criativo demonstrativo** (`criativos.md`,
 - Checar: a entrega **sustenta a promessa**? (Reembolso/churn alto = entrega
   fraca, não copy — ver `diagnostico-de-metricas.md`, §2-E.)
 
+## Passo 4 — Emendar
+Entregável fechado → o próximo passo é **`/criar-criativos`** (agora o **último**
+da produção): com a página final e a **capa** prontas pra alimentar o anúncio, e
+o ângulo vencedor das métricas pra priorizar. Ordem: copy → site → entregável →
+**criativos**.
+
 ## Regras
 
 - **Formato segue o modelo** — não force PDF num SaaS nem software num info.
@@ -100,6 +116,10 @@ página de vendas e **criativo demonstrativo** (`criativos.md`,
   `clonagem-de-oferta.md`, IP).
 - **Qualidade = valor percebido.** Entregável tosco derruba preço e sobe
   reembolso, em qualquer formato.
+- **Capa nunca crua** — é topo de funil (aparece na página e no criativo):
+  modelo bom, nunca IA fraca.
+- **Nome por transformação (Guia/Método), nunca pelo formato** — "PDF/apostila"
+  commoditiza e derruba o valor percebido.
 - **Ler só o módulo do ramo escolhido** (economia de crédito — ver protocolo
   no `LEIA-ME`).
 - SaaS: **não vender sem o checklist de segurança** fechado.

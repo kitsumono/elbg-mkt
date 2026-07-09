@@ -91,6 +91,13 @@ Apontar o módulo da ação: criativo → `criativos.md`; página/checkout →
 `esteira-de-monetizacao.md`; entrega → `entregavel.md`; escala →
 `trafego-e-campanhas.md` + gatilho de `protecao-de-oferta.md`.
 
+**Alimentar o próximo criativo.** Fechar o loop deixando explícito, num bloco
+curto, os **ângulos / formatos / hooks vencedores** (e os perdedores) — é o que
+a `/criar-criativos` lê pra curar as próximas variações por dado, não força
+bruta. Se o furo é **página/oferta** com a oferta correta, checar os sinais de
+**valor percebido** (`diagnostico-de-metricas.md` §4.4): bônus (value stack
+visual), nome (transformação, não "PDF") e capa (nunca crua).
+
 ## Regras
 
 - **Ler `diagnostico-de-metricas.md` e o briefing antes de opinar.**

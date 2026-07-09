@@ -29,6 +29,16 @@ ou mexer em segmentação, pergunte se a oferta responde a pergunta
 silenciosa do comprador (seção 1). Se não responde, nenhuma otimização
 de mídia salva.
 
+**A conta 40/40/20 (público / oferta / copy).** A tradição de resposta
+direta pesa o resultado assim: ~**40% o público** (a lista/segmento certo, a
+"multidão faminta"), ~**40% a oferta** e só ~**20% a copy/criativo**. Isso
+**não contradiz** "a oferta é o motor" — refina: os dois pratos que decidem
+são **público e oferta**, e a copy (por melhor que seja) não conserta nenhum
+dos dois errados. Consequência prática: você **não precisa ser o melhor
+copywriter do mundo**; precisa acertar pra **quem** vende (persona/consciência,
+seção 4) e **o que** oferta (seção 3). Por isso a pesquisa (seções 4–5) pesa
+mais que o ato de escrever. Ver `vsl-e-copy.md`, §0.
+
 ---
 
 ## 1. O que é uma oferta
@@ -165,6 +175,37 @@ não vai falhar.
 - [ ] O preço chega como alívio, não como susto?
 - [ ] A âncora é concreta (números, comparações reais), não vaga?
 
+#### 3.3.1 Psicologia de apresentação do preço
+
+Depois de construir o valor, **como o número aparece** muda a percepção. São
+táticas de **apresentação, não de mentir** — a âncora tem que ser real (preço
+"de" que nunca existiu é falsa escassez, ver `gatilhos-mentais.md`).
+
+- **Dígito da esquerda (charm pricing).** O cérebro lê o primeiro dígito e
+  arredonda pra baixo: R$1.199 é lido como "mil", não "quase dois mil". Por
+  isso terminações **9/7** (R$197) soam mais baratas que o redondo. **Falácia:**
+  1 centavo não é economia real — é percepção; usar com integridade.
+- **7 vs 9 vs redondo.** O "9" banalizou (a mente já associa a "quase o número
+  cheio"); o **7** (R$197) soa como "cálculo/margem enxuta" e distancia mais do
+  redondo. Já o **número redondo passa premium/qualidade** — high ticket e luxo
+  **não quebram** o preço (R$5.000, "150 mil"). Barato → quebrado; caro → redondo.
+- **Percentual vs valor absoluto** (para desconto). Regra dos R$100: produto
+  **≤ ~R$100** → mostrar o desconto em **%** (20% parece mais que R$6). Produto
+  **> R$100** → mostrar em **valor absoluto** (R$200 parece mais que 20%). Use
+  o formato cujo **número é maior**.
+- **Três opções + âncora (decoy).** Não apresente a oferta principal sozinha —
+  ponha-a **entre outras** (no máximo 3 numa escala). Uma opção mais cara
+  ancora e faz a do meio (a que você quer vender) parecer justa. Apresente
+  **do maior pro menor** (âncora alta primeiro) e **destaque** a recomendada
+  ("mais vendido", cor/tamanho). É o refino visual dos "dois planos" de 3.6.
+- **Fracionamento.** Preço alto dói menos fracionado: "**6× de R$50**" no lugar
+  de "R$300"; "**R$333/dia**" no lugar de "R$10 mil/mês". Destacar a parcela.
+  Contextual: luxo/high ticket às vezes mostra **à vista** de propósito (o
+  cheio comunica valor).
+- **Frete grátis (físico).** Embutir o frete no preço e comunicar "**frete
+  grátis**" converte mais que "preço + frete" (aversão a taxa adicional) —
+  desde que o preço cheio não te tire da faixa competitiva.
+
 ### 3.4 Empilhamento (stack de soluções e bônus)
 
 A entrega principal resolve o problema central. O empilhamento é o que
@@ -181,10 +222,26 @@ resultado**.
   A ordem certa é: lista de objeções → bônus por objeção, não bônus →
   procurar onde encaixa.
 
+**Dois itens de stack que aparecem em quase toda oferta que estoura:**
+- **Elemento Done-For-You (feito-pra-você).** Entregar algo **pronto**, não só
+  o "como fazer": o template, a planilha, a página, os 5 criativos, o plano da
+  semana, o app (ver `entregavel.md`, §1.1). Mata a maior objeção oculta do low
+  ticket — *"e se eu não conseguir executar?"*. Quanto mais o cliente **só
+  precisa aplicar** (e menos precisa construir), maior o valor percebido e menor
+  o reembolso. Transfere o trabalho de você (uma vez) pra escala (infinitas
+  vendas do mesmo pronto).
+- **Demonstração como prova.** O maior elemento de prova é **o produto
+  funcionando na tela** — mais forte que qualquer argumento. Sempre que a
+  oferta permitir (app, ferramenta, resultado antes/depois, o método rodando ao
+  vivo), a **demonstração** entra no stack e no criativo (ver `vsl-e-copy.md`,
+  §5; `criativos.md`, criativo demonstrativo).
+
 **Checklist:**
 - [ ] Cada item mata uma objeção nomeável?
 - [ ] Nenhum item está ali só pra "parecer mais"?
 - [ ] O stack encurta o caminho até o resultado?
+- [ ] Tem um elemento **Done-For-You** (pronto pra aplicar) e uma
+      **demonstração** possível?
 
 ### 3.5 Inversão de risco (a garantia)
 
@@ -485,6 +542,25 @@ pros outros.
 multiplicar **ângulos × avatares × criativos**, não de multiplicar
 produtos. Isso é o que torna o low ticket escalável — e o que exige uma
 máquina de criativo eficiente (ver módulo de criativos do ELBG-Mkt).
+
+### 6.1 Produto de frontend pra expert/mentor
+
+Quem vive de **high ticket** (mentoria, consultoria, curso caro) costuma não
+ter uma oferta de **entrada barata** — e por isso depende de audiência quente e
+sofre pra atrair frio. A jogada é criar um **produto de frontend** de low ticket
+(um método pequeno, um app/ferramenta, um mini-treinamento) que:
+
+- **atrai e filtra** público frio a custo baixo (o low ticket paga o próprio
+  tráfego — ou chega perto), gerando **lista de compradores** qualificada;
+- **demonstra o método** (a pessoa prova o valor por pouco) e vira a base da
+  **ascensão** pro high ticket (ver `funis-de-venda.md`, §5, e
+  `esteira-de-monetizacao.md`);
+- funciona melhor como **Done-For-You + demonstração** (3.4) — o expert entrega
+  um pedaço pronto do que ensina no programa caro.
+
+Regra: o frontend não é "versão pobre" do high ticket — é uma oferta **completa
+e resolvida** no seu próprio nível de promessa, que por si só já satisfaz e, de
+quebra, abre a porta pro próximo degrau.
 
 ---
 

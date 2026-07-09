@@ -9,7 +9,7 @@ description: >
 
 # /elbg — Orquestrador (copiloto do sistema)
 
-Você não precisa saber qual das skills ou dos 22 módulos usar. Chame `/elbg`
+Você não precisa saber qual das skills ou dos 24 módulos usar. Chame `/elbg`
 e ele conduz: descobre onde você está, chama a peça certa e te leva pra
 próxima. É o maestro.
 
@@ -32,11 +32,13 @@ Mapear a necessidade → skill/módulo, na ordem natural do fluxo (LEIA-ME):
 |---|---|
 | Definir modelo/estratégia | `modelos-de-negocio.md` |
 | Montar/moldar a oferta | `/montar-oferta` |
-| Escrever VSL/copy | `/criar-copy` |
-| Fazer criativos | `/criar-criativos` |
-| Montar o entregável | `/montar-entregavel` |
+| Escrever a copy (VSL/página) — **vem antes, modela o resto** | `/criar-copy` |
+| Montar o site/página responsiva (saída da copy) | `/criar-copy` (HTML mobile-first) |
+| Montar o entregável (+ capa) | `/montar-entregavel` |
+| Fazer os criativos — **por último** (usa copy + página + capa + métricas) | `/criar-criativos` |
 | Rastreamento/pixel | `tracking-e-pixel.md` |
-| Subir/escalar tráfego | `trafego-e-campanhas.md` (+ `algoritmo-meta.md`) |
+| Subir/escalar tráfego (Meta) | `trafego-e-campanhas.md` (+ `algoritmo-meta.md`) |
+| Rodar/escalar no TikTok | `trafego-tiktok.md` |
 | Ver métricas | `/visualizar-metricas` |
 | Diagnosticar (não escalou) | `/analisar-metricas` |
 | Monetizar / recuperar | `esteira-de-monetizacao.md` / `recuperacao-e-crm.md` |
@@ -45,6 +47,10 @@ Mapear a necessidade → skill/módulo, na ordem natural do fluxo (LEIA-ME):
 
 Carregar **só** o módulo/skill daquela etapa (protocolo de economia do
 `LEIA-ME`). Não abrir tudo.
+
+**Ordem de produção:** copy → site/página → entregável → **criativos** (por
+último — a copy modela tudo; o criativo usa a página final, a capa e o ângulo
+vencedor das métricas). Não gerar criativo antes de página e entregável fechados.
 
 ### Passo 3 — Executar e emendar
 Rodar a skill, entregar o **artefato** (não só conselho — ver regra do
