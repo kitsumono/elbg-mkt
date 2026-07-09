@@ -24,7 +24,7 @@ LEIA-ME.md         → índice + guia por necessidade (comece aqui)
 CLAUDE.md          → identidade visual + regras sempre-on (carrega toda sessão)
 conhecimento/      → a teoria (24 módulos), o "como pensar"
 templates/         → esqueletos de partida (andaime, não gabarito)
-.claude/skills/    → as ações (8 skills) — entregam artefato pronto
+.claude/skills/    → as ações (9 skills) — entregam artefato pronto
 _projeto/          → a camada viva, preenchida por projeto
 ```
 
@@ -32,6 +32,9 @@ _projeto/          → a camada viva, preenchida por projeto
 
 `elbg` (orquestrador) · `montar-oferta` · `criar-copy` · `criar-criativos` ·
 `montar-entregavel` · `analisar-metricas` · `visualizar-metricas` · `contexto`
+
+Utilitária (fora do fluxo do `/elbg`): `llm-council` — conselho crítico
+anti-bajulação, chamado sob demanda (`/llm-council`).
 
 ## Princípios
 
@@ -44,4 +47,7 @@ como manual).
 ## Origem
 
 Conhecimento destilado e reorganizado a partir de conteúdo de marketing
-(transcrições de vídeos), reescrito em módulos próprios. Uso pessoal/interno.
+(transcrições de vídeos), reescrito em módulos próprios. Uso pessoal por ora —
+construído como sistema autônomo e portátil (integrações opcionais e
+desacopladas, defaults do sistema separados do que é de cada projeto), o que
+deixa a porta aberta pra uma eventual distribuição no futuro.
