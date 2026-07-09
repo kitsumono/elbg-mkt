@@ -55,6 +55,33 @@ Base já definida no sistema (ver `clonagem-de-oferta.md` §2 e
 Este módulo cuida do próximo nível: **como esse material é diagramado** pra
 virar vantagem.
 
+### 1.1 Formatos além do PDF — o app como entregável
+
+PDF é o padrão, mas não é a única forma. Quando a transformação envolve
+**usar** algo (calcular, acompanhar, gerar, diagnosticar), um **app/ferramenta**
+entrega mais valor percebido que um documento — e sobe o teto de ticket e de
+recorrência. Hoje dá pra montar isso **sem programar**, com IA no-code:
+
+- **Ferramentas:** **Base44 / Lovable / Replit** (o app em si, gerado por
+  prompt) + **Supabase** (banco pra guardar dados/usuários). Descreve a
+  ferramenta em linguagem natural, ela gera o app funcional.
+- **O que vira app (exemplos):** calculadora/planejador do nicho (macros,
+  finanças, cronograma de estudo), **diagnóstico interativo** (o próprio quiz
+  vira o produto — ver `funis-de-venda.md`, §1), gerador (de cardápio, treino,
+  roteiro) alimentado pelas respostas do cliente, painel de acompanhamento.
+- **Por que é forte:** (1) **tangibiliza mais** que PDF — a pessoa *usa*, não
+  só lê; (2) **personalização real** (o app responde aos dados dela); (3) abre
+  **recorrência** natural (acesso contínuo justifica assinatura — ver
+  `esteira-de-monetizacao.md`); (4) é **demonstração** pronta pro criativo (o
+  produto funcionando na tela é a maior prova — ver `vsl-e-copy.md`, §5).
+- **Formatos leves adjacentes:** um **template de Notion** entregue como
+  workspace clonável também tangibiliza bem e é rápido de montar.
+
+Cuidado de sistema (produto vendido a terceiros): app depende de conta no
+provedor no-code e no Supabase — trate como **camada opcional**. Se o cliente
+não tem/quer, o entregável em PDF (o layout executor abaixo) cobre o caso. Não
+transforme a ferramenta externa em dependência fixa do fluxo.
+
 ---
 
 ## 2. O Layout Executor — os 4 elementos

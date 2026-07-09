@@ -56,6 +56,49 @@ trabalho absurdo e te tira do essencial; a psicologia do quiz já é validada.
 Pra ver o que funciona agora, **modele (não copie) os funis da Mind Valley e
 da Golden Hippo** — dos maiores players de tráfego direto do mundo.
 
+**Anatomia de um quiz que converte (a psicologia, etapa a etapa):**
+
+1. **CTA de entrada = "teste/diagnóstico gratuito", não "quiz".** A promessa
+   é um resultado ("Descubra seu [tipo/perfil] em 60s"), não "responda um
+   questionário". A pessoa entra pra *ganhar um diagnóstico*, não pra
+   trabalhar. Isso muda a taxa de início.
+2. **Pergunta 1 fácil e de baixo atrito** (1 clique, sem digitar) pra disparar
+   o microcompromisso. A fricção sobe só depois que ela já começou.
+3. **Perguntas no modelo SPIN** — cada pergunta faz a pessoa se vender a dor
+   sozinha: **S**ituação (onde você está) → **P**roblema (o que te incomoda) →
+   **I**mplicação (o que isso te custa se continuar) → **N**ecessidade (imagine
+   resolvido). A pergunta de *implicação* é a que agita — é ela que faz a
+   oferta parecer barata depois.
+4. **Personalização visível.** Reflita as respostas de volta na tela ("Você
+   marcou X e Y — isso indica…"). A pessoa precisa *sentir* que o quiz está
+   respondendo a ela, não rodando um script.
+5. **Tela de loading / "montando seu resultado".** Uma barra de progresso com
+   micro-mensagens ("analisando suas respostas… cruzando com 12 mil perfis…")
+   cria **valor percebido** e antecipação — o resultado "custou" processamento,
+   então vale mais. Ver `diagnostico-de-metricas.md`, §4.4 (sinais de valor).
+6. **Prévia do resultado/plano antes de pedir o e-mail** (quando captura):
+   mostra parte do diagnóstico, segura o resto atrás do cadastro. Curiosidade
+   fecha o lead.
+7. **Resultado = ponte pra oferta.** O diagnóstico nomeia o problema dela na
+   linguagem dela e entrega a solução recomendada (a oferta / a mini VSL). O
+   quiz inteiro existe pra que a oferta chegue como *conclusão inevitável*, não
+   como venda (é a transferência de desejo — ver `vsl-e-copy.md`, §3).
+
+**Oferta dinâmica (a alavanca de escala do quiz):** como você já coletou perfil,
+pode mostrar **oferta diferente por resposta** — produto, bônus, ângulo de copy
+e até **ticket** variando conforme o segmento. Comece com UMA oferta (não
+complexifique cedo) e vá abrindo variações só onde o volume justificar.
+
+**Teste de ticket dentro do quiz:** o quiz é o melhor lugar pra A/B de preço —
+mesma jornada, split no preço final por perfil/segmento, e você lê qual ticket
+maximiza receita por sessão (não por conversão isolada). Cruza com
+`diagnostico-de-metricas.md`.
+
+**Ferramenta:** dá pra montar o quiz num app no-code de IA (Base44/Lovable/Replit
++ Supabase pra guardar respostas) e usar o próprio diagnóstico como **entregável
+personalizado** — ver `entregavel.md`. Depois do resultado, uma **mini VSL de
+3–6 min** (ver `vsl-e-copy.md`, §9) fecha melhor que VSL longa no low ticket.
+
 ## 2. VSL — o mais poderoso
 
 **Fluxo:** tráfego frio → anúncio → página só com o vídeo de vendas →

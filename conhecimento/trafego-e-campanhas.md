@@ -28,6 +28,32 @@ CBO duplicando) esfria — a ponto de muita gente ter achado que o Meta Ads
 tinha "morrido" quando na verdade só o método é que estava defasado. Este
 módulo detalha BIDCAP como caminho principal e registra a alternativa CBO.
 
+### 0.1 Teste a estrutura NA conta, antes dos criativos
+
+"Teste tudo" tem uma ordem. A **estrutura** que ganha (ABO / CBO / Advantage /
+BIDCAP / baiana) **muda de conta pra conta** — o mesmo BM/conta/pixel/histórico
+reage diferente. Então, ao entrar numa conta nova, o primeiro teste **não é de
+criativo, é de estrutura**: suba a mesma oferta + o mesmo punhado de criativos
+validados em 2–3 estruturas em paralelo e veja **qual estrutura a conta
+prefere**. Só depois você escala criativo dentro da estrutura vencedora. Testar
+criativo numa estrutura que a conta rejeita é confundir problema de mídia com
+problema de peça.
+
+### 0.2 GCO — Geração, Coleta, Otimização
+
+O ciclo operacional do tráfego, em três tempos (dá pra pensar cada dia/semana
+por ele):
+- **Geração** — colocar coisa nova na rua: criativos novos, hooks novos, ângulos
+  novos, estruturas novas. É o motor de topo; sem geração constante, a conta
+  seca (criativo cansa — ver `algoritmo-meta.md`).
+- **Coleta** — deixar rodar tempo suficiente pra **juntar dado** (não julgar
+  cedo). Só se otimiza o que tem volume; matar/escalar sem dado é chute.
+- **Otimização** — com o dado coletado, agir: escalar o que dá ROAS, matar o que
+  gasta sem vender, modelar o vencedor. O loop `analisar → identificar →
+  priorizar` de `construcao-de-oferta.md`, §5.1.
+A disciplina é **manter os três girando** — a maioria só gera (e nunca coleta
+direito) ou só otimiza (e para de gerar, secando a conta).
+
 ---
 
 ## 1. Estrutura de campanha BIDCAP
@@ -71,7 +97,11 @@ conjunto.
 - Mídia: subir o criativo pronto (ver `criativos.md`). Manter corte/edições
   no original.
 - Texto: título (comumente selo de 5 estrelas + nota factível tipo
-  4,83/5). CTA "Saiba mais".
+  4,83/5). CTA "Saiba mais". **Se o funil for quiz/diagnóstico**, a copy do
+  anúncio e o CTA puxando um **"teste/diagnóstico gratuito"** (em vez de
+  "compre"/"saiba mais") costuma subir o CTR e a taxa de início do quiz — a
+  pessoa clica pra *ganhar um diagnóstico*, não pra ver oferta (ver
+  `funis-de-venda.md`, §1).
 - **Desativar todos os aprimoramentos manualmente.** Não usar geração de
   imagem do gerenciador.
 
@@ -116,6 +146,15 @@ oferta. Duplicar o anúncio trocando só a mídia. Pode subir sem medo.
 
 **Subir** na madrugada do dia seguinte (data de início ~meia-noite/6h).
 Deixar gastar e observar se sai venda.
+
+**Cadência de validação (dar tempo pro dado — a "Coleta" do GCO, §0.2).** Não
+julgue oferta nova numa tarde. Um ritmo prático que muita operação usa: subir na
+**virada da semana** e dar à campanha **~3 dias corridos** antes de decidir
+matar/escalar — o algoritmo precisa sair do aprendizado e o comportamento de
+compra oscila por dia da semana (fim de semana costuma ter volume e custo
+diferentes de meio de semana). Defina o **critério de "respondeu" em número
+antes de subir** (ver `construcao-de-oferta.md`, §7) e vá até o fim da janela
+antes de desistir — matar no dia 1 é confundir ruído com sinal.
 
 **Se NÃO sair venda:** não chutar no escuro — diagnosticar. Personalizar
 colunas (CPC, cliques no link, finalizações de compra/checkout, valor
